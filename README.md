@@ -1,73 +1,41 @@
-# React + TypeScript + Vite
+# Joe Alcorn – MET CS601 Term Project Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Live Site:** https://cs601-termproject-alcorn.netlify.app  
+(Replace with your actual Netlify URL once deployed)
 
-Currently, two official plugins are available:
+**GitHub Repository:** https://github.com/goldengoose-1/jalcorn-cs601-term-project
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Overview
+This is my final term project for Boston University MET CS601 – Web Application Development.  
+A fully responsive, modern single-page application (SPA) personal portfolio built from scratch using **React + TypeScript + Vite**, showcasing everything I learned in the course.
 
-## React Compiler
+## Features & Technologies (All Requirements Met + Extra Credit)
+- **5+ content pages** – Home, About, Projects, Resume, Contact
+- **React + TypeScript** – full type safety throughout the app (extra credit)
+- **React Router** – client-side routing for smooth navigation
+- **HTML5 Canvas API** – animated particle background on Home page (extra credit)
+- **CSS Grid & Flexbox only** – no frameworks, fully responsive mobile-first design
+- **DOM manipulation** – canvas animation, dynamic routing
+- **Professional resume page** – includes current role as Governance, Risk & Compliance Analyst (Cyber Supply Chain Risk Management) at an aerospace company
+- **All 6 course assignments showcased** on the Projects page
+- **Accessibility** – semantic HTML, alt text, proper contrast, keyboard navigable
+- **Deployed** via Netlify (continuous deployment ready)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Local Development
+npm install
+npm run dev          # Starts at http://localhost:5173
+npm run build        # Creates production build in /dist
 
-## Expanding the ESLint configuration
+##Deployment
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+Built with Vite and npm run build
+Deployed via Netlify Drop
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+##Course Learning Outcomes Demonstrated:
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
-
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+- Mastery of HTML5, CSS3, JavaScript, and TypeScript
+- Advanced React concepts (components, hooks, routing)
+- DOM manipulation and HTML5 APIs (Canvas)
+- Responsive, accessible, professional web design
+- Version control with Git & GitHub
+- Modern deployment workflow
