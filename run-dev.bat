@@ -1,0 +1,3 @@
+@echo off
+echo Starting Joe Alcorn's Portfolio...
+npm run dev
